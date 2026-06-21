@@ -10,6 +10,7 @@ import PurchasingPanel from './pages/PurchasingPanel';
 import SalesPanel from './pages/SalesPanel';
 import AccountantLedger from './pages/AccountantLedger';
 import AdminPanel from './pages/AdminPanel';
+import LandingPage from './pages/LandingPage';
 import './App.css';
 
 const ROLE_HOME = {
@@ -101,7 +102,7 @@ export default function App() {
       </Route>
 
       {/* Catch-all */}
-      <Route path="/" element={<RoleRedirect />} />
+      <Route path="/" element={<LandingPage />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   );
