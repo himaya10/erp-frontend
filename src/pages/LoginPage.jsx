@@ -41,6 +41,30 @@ export default function LoginPage() {
       <div className="bg-orb bg-orb--3"></div>
 
       <div className="login-card">
+        <div style={{ marginBottom: '1.5rem', display: 'flex', alignItems: 'center' }}>
+          <a
+            href="#"
+            onClick={(e) => { e.preventDefault(); navigate('/'); }}
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px',
+              fontSize: '0.85rem',
+              color: 'var(--text-secondary)',
+              transition: 'color 0.2s',
+              cursor: 'pointer'
+            }}
+            onMouseEnter={(e) => e.target.style.color = 'var(--neon-cyan)'}
+            onMouseLeave={(e) => e.target.style.color = 'var(--text-secondary)'}
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            Back to Home
+          </a>
+        </div>
+
         <div className="login-header">
           <div className="login-logo">⚡</div>
           <h1>ERP Lite</h1>
@@ -64,7 +88,23 @@ export default function LoginPage() {
           </div>
 
           <div className="form-group">
-            <label htmlFor="password">Password</label>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+              <label htmlFor="password" style={{ margin: 0 }}>Password</label>
+              <a
+                href="#"
+                onClick={(e) => { e.preventDefault(); alert('Please contact the IT administrator to reset your password.'); }}
+                style={{
+                  fontSize: '0.78rem',
+                  color: 'var(--neon-cyan)',
+                  transition: 'color 0.2s',
+                  textDecoration: 'none'
+                }}
+                onMouseEnter={(e) => e.target.style.color = 'var(--neon-purple)'}
+                onMouseLeave={(e) => e.target.style.color = 'var(--neon-cyan)'}
+              >
+                Forgot Password?
+              </a>
+            </div>
             <input
               id="password"
               type="password"
